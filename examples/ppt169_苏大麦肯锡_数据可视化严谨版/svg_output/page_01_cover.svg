@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <!-- 背景 -->
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  
+  <!-- 苏州大学风格侧边装饰 (Red Only) -->
+  <rect x="0" y="0" width="180" height="720" fill="#C2002F"/> 
+  
+  <!-- Logo/Decor -->
+  <text x="90" y="80" text-anchor="middle" font-family="Times New Roman, serif" font-size="72" font-weight="bold" fill="#FFFFFF" fill-opacity="0.2">SC</text>
+  <text x="90" y="680" text-anchor="middle" font-family="Arial" font-size="14" fill="#FFFFFF" transform="rotate(-90, 90, 680)">SOOCHOW UNIVERSITY</text>
+  
+  <!-- 内容区容器 -->
+  <g transform="translate(260, 0)">
+    
+    <!-- 主标题 (Theme: Data Vis) -->
+    <text x="0" y="260" font-family="SimSun, serif" font-size="24" font-weight="bold" fill="#666666" letter-spacing="2">GRADUATE COURSE PRES.</text>
+    
+    <text x="0" y="320" font-family="SimSun, serif" font-size="64" font-weight="bold" fill="#C2002F">
+      数据可视化与图表写作
+    </text>
+    <text x="0" y="390" font-family="Microsoft YaHei, sans-serif" font-size="32" fill="#333333">
+      Data Visualization &amp; Academic Chart Writing
+    </text>
+    
+    <!-- 红色强调线 -->
+    <rect x="0" y="430" width="100" height="8" fill="#C2002F"/>
+    
+    <!-- 副标题 (Case Study) -->
+    <text x="0" y="480" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#666666">
+      Case Study: Vaswani et al. "Attention Is All You Need"
+    </text>
+    
+    <!-- 附加信息区域 -->
+    <g transform="translate(0, 560)">
+      <rect x="0" y="0" width="900" height="100" fill="#FAFAFA" stroke="#E0E0E0"/>
+      <line x1="0" y1="0" x2="5" y2="100" stroke="#C2002F" stroke-width="10"/>
+      
+      <text x="30" y="35" font-family="SimHei, sans-serif" font-size="16" fill="#333333" font-weight="bold">汇报人信息</text>
+      <text x="30" y="70" font-family="Microsoft YaHei, sans-serif" font-size="18" fill="#444444">
+        张三 <tspan fill="#999" font-size="14"> (计算机科学与技术学院)</tspan>  |  学号：2021123456  |  2025年12月19日
+      </text>
+      
+      <text x="500" y="35" font-family="SimHei, sans-serif" font-size="16" fill="#333333" font-weight="bold">课程信息</text>
+      <text x="500" y="70" font-family="Microsoft YaHei, sans-serif" font-size="18" fill="#444444">
+        学术写作与沟通 <tspan fill="#999" font-size="14">(CS-601)</tspan>
+      </text>
+    </g>
+  </g>
+</svg>

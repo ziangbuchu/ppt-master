@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <!-- 背景 -->
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  
+  <!-- Header -->
+  <rect x="0" y="0" width="1280" height="20" fill="#C2002F"/>
+  <text x="1240" y="55" text-anchor="end" font-family="Arial" font-size="14" fill="#999">8 / 9</text>
+  
+  <!-- Action Title -->
+  <text x="60" y="80" font-family="SimSun, serif" font-size="36" font-weight="bold" fill="#C2002F">
+    Attention Heatmap 是模型内部机制的可解释性探针 (Probe)
+  </text>
+  <line x1="60" y1="100" x2="1220" y2="100" stroke="#E0E0E0" stroke-width="2"/>
+  
+  <!-- Content -->
+  <g transform="translate(60, 140)">
+    
+    <!-- Left: REAL IMAGE INTEGRATION -->
+    <g transform="translate(0, 0)">
+      <text x="0" y="20" font-family="Times New Roman, serif" font-size="16" font-style="italic" fill="#333">Figure 3: Layer 4 Head 2 Matrix</text>
+      
+      <!-- Image Container -->
+      <rect x="0" y="40" width="400" height="400" fill="#FFFFFF" stroke="#333"/>
+      
+      <!-- Embedding Real Heatmap -->
+      <image href="../images/heatmap_real.png" x="0" y="40" width="400" height="400" preserveAspectRatio="xMidYMid meet"/>
+      
+    </g>
+    
+    <!-- Right: High Density Analysis -->
+    <g transform="translate(560, 0)">
+      
+      <!-- Point 1 -->
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="600" height="110" fill="#FAFAFA" stroke="#E0E0E0"/>
+        <rect x="0" y="0" width="6" height="110" fill="#333"/>
+        <text x="20" y="35" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#333">1. 调试工具 (Debugging Tool)</text>
+        <text x="20" y="70" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#333">
+          <tspan x="20" dy="0">Heatmap 不仅仅是结果展示，更是打开黑盒的钥匙。</tspan>
+          <tspan x="20" dy="22">它揭示了模型到底"看"到了什么？关注语法依赖还是语义关联？</tspan>
+        </text>
+      </g>
+      
+      <!-- Point 2 -->
+      <g transform="translate(0, 130)">
+        <rect x="0" y="0" width="600" height="110" fill="#FAFAFA" stroke="#E0E0E0"/>
+        <rect x="0" y="0" width="6" height="110" fill="#C2002F"/>
+        <text x="20" y="35" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#C2002F">2. 模式识别 (Pattern Recognition)</text>
+        <text x="20" y="70" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#333">
+          <tspan x="20" dy="0">• 对角线模式 (Diagonal): 捕捉局部上下文或语序。</tspan>
+          <tspan x="20" dy="22">• 垂直条纹 (Vertical): 特定 token (如分隔符) 的全局广播。</tspan>
+        </text>
+      </g>
+      
+      <!-- Point 3 -->
+      <g transform="translate(0, 260)">
+        <rect x="0" y="0" width="600" height="110" fill="#FAFAFA" stroke="#E0E0E0"/>
+        <rect x="0" y="0" width="6" height="110" fill="#333"/>
+        <text x="20" y="35" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#333">3. 严谨标注 (Rigor)</text>
+        <text x="20" y="70" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#333">
+          <tspan x="20" dy="0">必须精确注明坐标轴含义及头部索引：</tspan>
+          <tspan x="20" dy="22">Layer-k, Head-i, Input Sequence vs Output Sequence.</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+  
+  <g transform="translate(60, 560)">
+    <rect x="0" y="0" width="1160" height="100" fill="#FAFAFA" stroke="#C2002F" stroke-width="2"/>
+    <text x="30" y="40" font-family="SimHei, sans-serif" font-size="18" font-weight="bold" fill="#C2002F">核心结论 (Key Takeaway)</text>
+    <text x="30" y="75" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#333333">
+      可解释性 (Interpretability) 是当前 AI 研究的热点。优秀的 Heatmap 能为模型决策提供<tspan font-weight="bold" fill="#C2002F">直观的物理意义解释</tspan>，是将 Engineering 提升为 Science 的关键证据。
+    </text>
+  </g>
+  
+  <text x="60" y="690" font-family="Arial" font-size="12" fill="#999999">Source: Illustrated conceptualization of multi-head attention patterns.</text>
+</svg>

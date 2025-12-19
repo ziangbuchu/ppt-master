@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <!-- 背景 -->
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  
+  <!-- Header -->
+  <rect x="0" y="0" width="1280" height="20" fill="#C2002F"/>
+  <text x="1240" y="55" text-anchor="end" font-family="Arial" font-size="14" fill="#999">4 / 9</text>
+  
+  <!-- Action Title -->
+  <text x="60" y="80" font-family="SimSun, serif" font-size="36" font-weight="bold" fill="#C2002F">
+    优化 Data-Ink Ratio 本质是最大化视觉通道的信噪比 (SNR)
+  </text>
+  <line x1="60" y1="100" x2="1220" y2="100" stroke="#E0E0E0" stroke-width="2"/>
+  
+  <!-- Content: Comparison -->
+  <g transform="translate(60, 140)">
+    
+    <!-- Left: Low SNR (Grey) -->
+    <g transform="translate(0, 0)">
+      <text x="0" y="-10" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#333">低信噪比 (Low SNR)</text>
+      <rect x="0" y="0" width="560" height="340" fill="#EEEEEE" stroke="#999999"/>
+      
+      <!-- Visual Artifacts -->
+      <line x1="0" y1="50" x2="560" y2="50" stroke="#FFFFFF" stroke-width="3"/>
+      <line x1="0" y1="100" x2="560" y2="100" stroke="#FFFFFF" stroke-width="3"/>
+      <line x1="0" y1="150" x2="560" y2="150" stroke="#FFFFFF" stroke-width="3"/>
+      <line x1="0" y1="200" x2="560" y2="200" stroke="#FFFFFF" stroke-width="3"/>
+      <line x1="0" y1="250" x2="560" y2="250" stroke="#FFFFFF" stroke-width="3"/>
+      
+      <!-- 3D Bars (Greyscale) -->
+      <rect x="50" y="100" width="60" height="240" fill="#BBBBBB"/>
+      <rect x="60" y="90" width="60" height="240" fill="#999999"/>
+      <rect x="150" y="150" width="60" height="190" fill="#BBBBBB"/>
+      <rect x="160" y="140" width="60" height="190" fill="#999999"/>
+      <rect x="250" y="80" width="60" height="260" fill="#BBBBBB"/>
+      <rect x="260" y="70" width="60" height="260" fill="#999999"/>
+      
+      <!-- Annotations (Red) -->
+      <text x="350" y="60" font-family="SimHei, sans-serif" font-size="16" fill="#666666">❌ 视觉噪音 (Noise)</text>
+      <text x="350" y="90" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666">
+        <tspan x="350" dy="0">• 冗余网格线</tspan>
+        <tspan x="350" dy="25">• 无意义3D效果</tspan>
+        <tspan x="350" dy="25">• 干扰性背景色</tspan>
+      </text>
+    </g>
+    
+    <!-- Right: High SNR (Red) -->
+    <g transform="translate(600, 0)">
+      <text x="0" y="-10" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#C2002F">高信噪比 (High SNR)</text>
+      <rect x="0" y="0" width="560" height="340" fill="#FFFFFF" stroke="#333333"/>
+      
+      <line x1="50" y1="300" x2="510" y2="300" stroke="#333333" stroke-width="1"/>
+      <line x1="50" y1="20" x2="50" y2="300" stroke="#333333" stroke-width="1"/>
+      
+      <!-- Data Points (Dark Grey) -->
+      <circle cx="100" cy="120" r="5" fill="#333"/>
+      <line x1="100" y1="100" x2="100" y2="140" stroke="#333" stroke-width="2"/>
+      <circle cx="200" cy="180" r="5" fill="#333"/>
+      <line x1="200" y1="160" x2="200" y2="200" stroke="#333" stroke-width="2"/>
+      <circle cx="300" cy="90" r="5" fill="#333"/>
+      <line x1="300" y1="70" x2="300" y2="110" stroke="#333" stroke-width="2"/>
+      
+      <!-- Trend Line (Red) -->
+      <polyline points="100,120 200,180 300,90 400,150" fill="none" stroke="#C2002F" stroke-width="4"/>
+      
+      <!-- Annotations (Red) -->
+      <text x="350" y="60" font-family="SimHei, sans-serif" font-size="16" fill="#C2002F">✅ 有效信号 (Signal)</text>
+      <text x="350" y="90" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666">
+        <tspan x="350" dy="0">• 数据点与趋势线</tspan>
+        <tspan x="350" dy="25">• 置信区间 (Confidence)</tspan>
+        <tspan x="350" dy="25">• 极简坐标轴</tspan>
+      </text>
+    </g>
+  </g>
+  
+  <!-- Takeaway Box -->
+  <g transform="translate(60, 560)">
+    <rect x="0" y="0" width="1160" height="100" fill="#FAFAFA" stroke="#C2002F" stroke-width="2"/>
+    <text x="30" y="40" font-family="SimHei, sans-serif" font-size="18" font-weight="bold" fill="#C2002F">核心结论 (Key Takeaway)</text>
+    <text x="30" y="75" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#333333">
+      Edward Tufte 的 "Data-Ink Ratio" 原则在计算机科学中的映射即为 <tspan font-weight="bold" fill="#C2002F">"最大化信噪比"</tspan>。任何不表达数据变化的像素都是对读者认知带宽 (Cognitive Bandwidth) 的浪费。
+    </text>
+  </g>
+  
+  <!-- Footer -->
+  <text x="60" y="690" font-family="Arial" font-size="12" fill="#999999">Source: Tufte, E. (1983). The Visual Display of Quantitative Information.</text>
+</svg>

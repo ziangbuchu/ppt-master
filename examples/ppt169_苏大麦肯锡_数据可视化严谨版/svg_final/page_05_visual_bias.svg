@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  
+  <rect width="1280" height="720" fill="#FFFFFF" />
+  
+  
+  <rect x="0" y="0" width="1280" height="20" fill="#C2002F" />
+  <text x="1240" y="55" text-anchor="end" font-family="Arial" font-size="14" fill="#999">5 / 9</text>
+  
+  
+  <text x="60" y="80" font-family="SimSun, serif" font-size="36" font-weight="bold" fill="#C2002F">
+    避免统计偏差与视觉编码引起的认知误导
+  </text>
+  <line x1="60" y1="100" x2="1220" y2="100" stroke="#E0E0E0" stroke-width="2" />
+  
+  
+  <g transform="translate(60, 140)">
+    
+    
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="370" height="380" fill="#FAFAFA" stroke="#E0E0E0" />
+      <rect x="0" y="0" width="370" height="6" fill="#666666" />
+      <text x="30" y="50" font-family="SimHei, sans-serif" font-size="22" font-weight="bold" fill="#333">1. 截断偏差 (Truncation)</text>
+      
+      <text x="30" y="90" font-family="Times New Roman, serif" font-size="18" font-style="italic" fill="#333">Error: Visual(dy) &gt;&gt; Actual(dy)</text>
+      
+      <g transform="translate(30, 200)">
+        <rect x="0" y="0" width="40" height="100" fill="#CCCCCC" />
+        <rect x="60" y="40" width="40" height="60" fill="#C2002F" />
+        <text x="0" y="120" font-size="12" fill="#666">Baseline (0)</text>
+        <text x="70" y="120" font-size="12" fill="#C2002F">Truncated</text>
+      </g>
+      
+      
+      <text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="30" y="130">Y轴截断会夸大数据的变化率。</text><text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="30" y="152">导致审稿人将微小的训练波动 (Noise)</text><text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="30" y="174">误判为显著的模型改进 (Improvement)。</text></g>
+    
+    
+    <g transform="translate(395, 0)">
+      <rect x="0" y="0" width="370" height="380" fill="#FAFAFA" stroke="#E0E0E0" />
+      <rect x="0" y="0" width="370" height="6" fill="#666666" />
+      <text x="30" y="50" font-family="SimHei, sans-serif" font-size="22" font-weight="bold" fill="#333">2. 感知幻觉 (Artifacts)</text>
+      
+      <text x="30" y="90" font-family="SimHei, sans-serif" font-size="16" fill="#333" font-weight="bold">Rainbow/Jet 色盘的危害</text>
+      
+      <rect x="30" y="110" width="310" height="30" fill="url(#rainbow)" />
+      
+      
+      <text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="30" y="160">亮度非线性 (Non-linear Luminance)</text><text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="30" y="182">会导致人眼在黄色/青色区域产生虚假</text><text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="30" y="204">的"边缘"，干扰对连续函数的理解。</text><text x="30" y="230" font-family="SimHei, sans-serif" font-size="16" fill="#C2002F" font-weight="bold">推荐: Viridis (单调亮度)</text>
+      <rect x="30" y="250" width="310" height="30" fill="url(#viridis)" />
+    </g>
+    
+    
+    <g transform="translate(790, 0)">
+      <rect x="0" y="0" width="370" height="380" fill="#FFF5F5" stroke="#E0E0E0" />
+      <rect x="0" y="0" width="370" height="6" fill="#C2002F" />
+      <text x="30" y="50" font-family="SimHei, sans-serif" font-size="22" font-weight="bold" fill="#333">3. 学术规范 (Best Practice)</text>
+      
+      <g transform="translate(30, 90)">
+        <rect x="0" y="0" width="310" height="60" fill="#FFFFFF" stroke="#E0E0E0" />
+        <text x="15" y="25" font-family="SimHei, sans-serif" font-size="16" fill="#333">零点基准 (Zero Baseline)</text>
+        <text x="15" y="45" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#666">柱状图必须以 0 为起点。</text>
+        
+        <rect x="0" y="70" width="310" height="60" fill="#FFFFFF" stroke="#E0E0E0" />
+        <text x="15" y="95" font-family="SimHei, sans-serif" font-size="16" fill="#333">截断标注 (Break Mark)</text>
+        <text x="15" y="115" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#666">必须使用波浪线 (≈) 显式标记。</text>
+        
+        <rect x="0" y="140" width="310" height="60" fill="#FFFFFF" stroke="#E0E0E0" />
+        <text x="15" y="165" font-family="SimHei, sans-serif" font-size="16" fill="#333">色盲安全 (Accessibility)</text>
+        <text x="15" y="185" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#666">黑白打印下仍保持灰度单调性。</text>
+      </g>
+    </g>
+  </g>
+  
+  <g transform="translate(60, 560)">
+    <rect x="0" y="0" width="1160" height="100" fill="#FAFAFA" stroke="#C2002F" stroke-width="2" />
+    <text x="30" y="40" font-family="SimHei, sans-serif" font-size="18" font-weight="bold" fill="#C2002F">核心结论 (Key Takeaway)</text>
+    <text x="30" y="75" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#333333">
+      避免使用具有误导性的视觉编码。柱状图必须包含零点，热力图必须使用感知均匀色盘 (Perceptually Uniform Colormaps)。<tspan font-weight="bold" fill="#C2002F">诚实的可视化</tspan>是科研诚信的第一道防线。
+    </text>
+  </g>
+  
+  <defs>
+    <linearGradient id="rainbow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FF0000" />
+      <stop offset="50%" style="stop-color:#00FF00" />
+      <stop offset="100%" style="stop-color:#0000FF" />
+    </linearGradient>
+    <linearGradient id="viridis" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#440154" />
+      <stop offset="50%" style="stop-color:#21918C" />
+      <stop offset="100%" style="stop-color:#FDE725" />
+    </linearGradient>
+  </defs>
+  
+  <text x="60" y="690" font-family="Arial" font-size="12" fill="#999999">Source: Wilke, C. O. (2019). Fundamentals of Data Visualization.</text>
+</svg>

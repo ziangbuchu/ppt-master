@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <!-- 背景 -->
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  
+  <!-- Header -->
+  <rect x="0" y="0" width="1280" height="20" fill="#C2002F"/>
+  <text x="1240" y="55" text-anchor="end" font-family="Arial" font-size="14" fill="#999">7 / 9</text>
+  
+  <!-- Action Title -->
+  <text x="60" y="80" font-family="SimSun, serif" font-size="36" font-weight="bold" fill="#C2002F">
+    拓扑结构图应直观反映张量流动 (Tensor Flow) 与模块解耦
+  </text>
+  <line x1="60" y1="100" x2="1220" y2="100" stroke="#E0E0E0" stroke-width="2"/>
+  
+  <!-- Content -->
+  <g transform="translate(60, 140)">
+    
+    <!-- Left: REAL IMAGE PLACEHOLDER -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="450" height="400" fill="#FFFFFF" stroke="#E0E0E0"/>
+      <!-- Replacing schematic with Image Link -->
+      <!-- Pointing to ../images/transformer_real.png relative to svg_output/ -->
+      <image href="../images/transformer_real.png" x="10" y="10" width="430" height="380" preserveAspectRatio="xMidYMid meet"/>
+      
+      <!-- Caption if placeholder -->
+      <text x="225" y="390" text-anchor="middle" font-size="12" fill="#999">Figure: Transformer Architecture (Source: Vaswani et al. 2017)</text>
+    </g>
+    
+    <!-- Right: High Density Analysis -->
+    <g transform="translate(480, 0)">
+      
+      <!-- Point 1: Computation Graph -->
+      <text x="0" y="40" font-family="SimHei, sans-serif" font-size="22" font-weight="bold" fill="#333">1. 计算图抽象 (Computation Graph)</text>
+      <text x="0" y="80" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666">
+        <tspan x="0" dy="0">不要将架构图画成简单的"方块堆叠"。必须清晰定义</tspan>
+        <tspan x="0" dy="22">张量的<tspan fill="#C2002F" font-weight="bold">维度变化 (Shape Transformation)</tspan>，例如从 Input</tspan>
+        <tspan x="0" dy="22">Embedding [B, L, D] 到 Logits [B, L, V] 的流动。</tspan>
+      </text>
+      
+      <line x1="0" y1="120" x2="600" y2="120" stroke="#E0E0E0" stroke-width="1"/>
+      
+      <!-- Point 2: Parallelism -->
+      <text x="0" y="160" font-family="SimHei, sans-serif" font-size="22" font-weight="bold" fill="#333">2. 并行化机制 (Parallelism)</text>
+      <text x="0" y="200" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666">
+        <tspan x="0" dy="0">Multi-Head Attention 的分支结构暗示了其对 <tspan fill="#333" font-weight="bold">GPU 并行计算</tspan></tspan>
+        <tspan x="0" dy="22">的亲和性 (Friendliness)，区别于 RNN 的串行依赖。</tspan>
+      </text>
+      
+      <line x1="0" y1="240" x2="600" y2="240" stroke="#E0E0E0" stroke-width="1"/>
+      
+      <!-- Point 3: Gradient Highway -->
+      <text x="0" y="280" font-family="SimHei, sans-serif" font-size="22" font-weight="bold" fill="#333">3. 梯度高速公路 (Gradient Highway)</text>
+      <text x="0" y="320" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666">
+        <tspan x="0" dy="0">残差连接 (Add &amp; Norm) 的旁路设计，是解决</tspan>
+        <tspan x="0" dy="22">深层网络<tspan fill="#C2002F" font-weight="bold">梯度消失 (Vanishing Gradient)</tspan> 的核心机制，</tspan>
+        <tspan x="0" dy="22">必须在图中用显著的线条标出。</tspan>
+      </text>
+    </g>
+  </g>
+  
+  <g transform="translate(60, 560)">
+    <rect x="0" y="0" width="1160" height="100" fill="#FAFAFA" stroke="#C2002F" stroke-width="2"/>
+    <text x="30" y="40" font-family="SimHei, sans-serif" font-size="18" font-weight="bold" fill="#C2002F">核心结论 (Key Takeaway)</text>
+    <text x="30" y="75" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#333333">
+      架构图本质上是算法的<tspan font-weight="bold" fill="#C2002F">逻辑拓扑 (Topology)</tspan>。优秀的架构图能让读者一眼看穿数据流向 (Data Flow) 与梯度流向 (Gradient Flow)，从而理解模型设计的精妙之处。
+    </text>
+  </g>
+  
+  <text x="60" y="690" font-family="Arial" font-size="12" fill="#999999">Source: Vaswani et al. (2017). Attention Is All You Need. NIPS.</text>
+</svg>

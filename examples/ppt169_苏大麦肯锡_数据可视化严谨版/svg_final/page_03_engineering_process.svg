@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  
+  <rect width="1280" height="720" fill="#FFFFFF" />
+  
+  
+  <rect x="0" y="0" width="1280" height="20" fill="#C2002F" />
+  <text x="1240" y="55" text-anchor="end" font-family="Arial" font-size="14" fill="#999">3 / 9</text>
+  
+  
+  <text x="60" y="80" font-family="SimSun, serif" font-size="36" font-weight="bold" fill="#C2002F">
+    将可视化视为从数据到洞察的"渲染管线" (Rendering Pipeline)
+  </text>
+  <line x1="60" y1="100" x2="1220" y2="100" stroke="#E0E0E0" stroke-width="2" />
+  
+  
+  <g transform="translate(60, 160)">
+    
+    
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="260" height="300" fill="#FFFFFF" stroke="#333" stroke-width="1" />
+      <rect x="0" y="0" width="260" height="50" fill="#444444" /> 
+      <text x="130" y="32" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#FFFFFF">1. INPUT</text>
+      
+      <text x="20" y="80" font-family="SimHei, sans-serif" font-size="16" font-weight="bold" fill="#333">原始数据输入</text>
+      <text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="20" y="110">• 实验 Log 文件 (Raw)</text><text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="20" y="135">• 预设目标受众 (Audience)</text><text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="20" y="160">• 领域背景知识 (Prior)</text></g>
+    
+    
+    <path d="M260,150 L300,150" stroke="#333" stroke-width="2" marker-end="url(#arrow)" />
+    
+    
+    <g transform="translate(300, 0)">
+      <rect x="0" y="0" width="260" height="300" fill="#FFFFFF" stroke="#333" stroke-width="1" />
+      <rect x="0" y="0" width="260" height="50" fill="#666666" /> 
+      <text x="130" y="32" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#FFFFFF">2. PROCESS</text>
+      
+      <text x="20" y="80" font-family="SimHei, sans-serif" font-size="16" font-weight="bold" fill="#333">数据蒸馏与聚合</text>
+      <text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="20" y="110">• 降维 (PCA/t-SNE)</text><text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="20" y="135">• 统计聚合 (Mean/Std)</text><text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="20" y="160">• 剔除离群值 (Outliers)</text></g>
+    
+    
+    <path d="M560,150 L600,150" stroke="#333" stroke-width="2" marker-end="url(#arrow)" />
+    
+    
+    <g transform="translate(600, 0)">
+      <rect x="0" y="0" width="260" height="300" fill="#FFFFFF" stroke="#333" stroke-width="1" />
+      <rect x="0" y="0" width="260" height="50" fill="#888888" /> 
+      <text x="130" y="32" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#FFFFFF">3. RENDER</text>
+      
+      <text x="20" y="80" font-family="SimHei, sans-serif" font-size="16" font-weight="bold" fill="#333">视觉编码映射</text>
+      <text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="20" y="110">• 几何映射 (Geometries)</text><text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="20" y="135">• 颜色编码 (Color Map)</text><text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="20" y="160">• 坐标系选择 (Log Scale)</text></g>
+    
+    
+    <path d="M860,150 L900,150" stroke="#333" stroke-width="2" marker-end="url(#arrow)" />
+    
+    
+    <g transform="translate(900, 0)">
+      <rect x="0" y="0" width="260" height="300" fill="#FFF5F5" stroke="#C2002F" stroke-width="2" />
+      <rect x="0" y="0" width="260" height="50" fill="#C2002F" /> 
+      <text x="130" y="32" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#FFFFFF">4. OUTPUT</text>
+      
+      <text x="20" y="80" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#333">洞察交付</text>
+      <text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="20" y="110">• 矢量格式 (PDF/EPS)</text><text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="20" y="135">• 可复现 (Reproducible)</text><text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="20" y="160">• 独立自洽 (Stand-alone)</text><rect x="20" y="200" width="220" height="80" fill="#FFFFFF" stroke="#C2002F" />
+      <text x="30" y="225" font-family="SimHei, sans-serif" font-size="14" fill="#C2002F">最终目标:</text>
+      <text x="30" y="250" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#333">Insight Delivery</text>
+    </g>
+  </g>
+  
+  
+  <g transform="translate(60, 560)">
+    <rect x="0" y="0" width="1160" height="100" fill="#FAFAFA" stroke="#C2002F" stroke-width="2" stroke-dasharray="0,0" />
+    <text x="30" y="40" font-family="SimHei, sans-serif" font-size="18" font-weight="bold" fill="#C2002F">核心结论 (Key Takeaway)</text>
+    <text x="30" y="75" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#333333">
+      在从 Data 到 Output 的每一步转换中，都存在"保真度 (Fidelity)"与"清晰度 (Clarity)"的权衡。学术图表的目标不是保留所有数据，而是<tspan font-weight="bold" fill="#C2002F">保留所有核心信号</tspan>。
+    </text>
+  </g>
+  
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333" />
+    </marker>
+  </defs>
+  
+  
+  <text x="60" y="690" font-family="Arial" font-size="12" fill="#999999">Source: Adapted from "Ten Simple Rules for Better Figures", PLOS Computational Biology.</text>
+</svg>

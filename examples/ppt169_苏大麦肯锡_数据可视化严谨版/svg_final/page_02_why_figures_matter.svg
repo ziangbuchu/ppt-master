@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  
+  <rect width="1280" height="720" fill="#FFFFFF" />
+  
+  
+  <rect x="0" y="0" width="1280" height="20" fill="#C2002F" />
+  <text x="1240" y="55" text-anchor="end" font-family="Arial" font-size="14" fill="#999">2 / 9</text>
+  
+  
+  <text x="60" y="80" font-family="SimSun, serif" font-size="36" font-weight="bold" fill="#C2002F">
+    图表是高维实验数据的"无损压缩"与逻辑证据链的核心
+  </text>
+  <line x1="60" y1="100" x2="1220" y2="100" stroke="#E0E0E0" stroke-width="2" />
+  
+  
+  <g transform="translate(60, 140)">
+    
+    
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="370" height="380" fill="#FAFAFA" stroke="#E0E0E0" />
+      <rect x="0" y="0" width="370" height="6" fill="#666666" />
+      <text x="30" y="50" font-family="SimHei, sans-serif" font-size="22" font-weight="bold" fill="#333">1. 认知效率 (Efficiency)</text>
+      
+      <text x="30" y="90" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#333" font-weight="bold">O(1) 复杂度的信息获取</text>
+      
+      <text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="30" y="125">"Teaser Figure" (核心示意图) 是审稿人</text><text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="30" y="147">扫视论文时的第一锚点。优质图表允许</text><text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="30" y="169">读者在无需阅读正文的情况下，瞬间捕</text><text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="30" y="191">捉核心贡献 (Contribution)。</text><rect x="30" y="220" width="310" height="130" fill="#FFFFFF" stroke="#CCCCCC" stroke-dasharray="2,2" />
+      <text x="185" y="290" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#999">[示意：人眼扫描路径热点图]</text>
+    </g>
+    
+    
+    <g transform="translate(395, 0)">
+      <rect x="0" y="0" width="370" height="380" fill="#FAFAFA" stroke="#E0E0E0" />
+      <rect x="0" y="0" width="370" height="6" fill="#666666" />
+      <text x="30" y="50" font-family="SimHei, sans-serif" font-size="22" font-weight="bold" fill="#333">2. 证据闭环 (Evidence)</text>
+      
+      <text x="30" y="90" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#333" font-weight="bold">从 Result Log 到 Verification</text>
+      
+      <text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="30" y="125">图表不应仅仅是实验数据的堆砌。每一</text><text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="30" y="147">张图都必须承担"验证假设"的责任。</text><text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="30" y="169">如果一张图不能直接佐证某个 Claim，</text><text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="30" y="191">它就是无效的噪点。</text><g transform="translate(30, 240)">
+         <line x1="0" y1="100" x2="300" y2="100" stroke="#666" stroke-width="1" />
+         <line x1="0" y1="0" x2="0" y2="100" stroke="#666" stroke-width="1" />
+         <text x="150" y="-10" text-anchor="middle" font-size="12" fill="#666">Hypothesis</text>
+         <path d="M0,100 Q150,0 300,20" fill="none" stroke="#C2002F" stroke-width="2" />
+         <text x="250" y="40" font-size="12" fill="#C2002F">Verified</text>
+      </g>
+    </g>
+    
+    
+    <g transform="translate(790, 0)">
+      <rect x="0" y="0" width="370" height="380" fill="#FFF5F5" stroke="#E0E0E0" />
+      <rect x="0" y="0" width="370" height="6" fill="#C2002F" />
+      <text x="30" y="50" font-family="SimHei, sans-serif" font-size="22" font-weight="bold" fill="#333">3. 拒稿风险 (Risk Metric)</text>
+      
+      <text x="30" y="90" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#333" font-weight="bold">推理延迟 (Inference Latency)</text>
+      
+      <text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="30" y="125">劣质图表迫使审稿人进行额外的脑力</text><text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="30" y="147">解码，增加了认知负荷。</text><text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="30" y="169">研究表明 (Freeman, 2020)：图表质量</text><text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="30" y="191">与论文被引数呈显著正相关。</text><text x="185" y="300" text-anchor="middle" font-family="Arial" font-size="64" font-weight="bold" fill="#C2002F">40%</text>
+      <text x="185" y="340" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666">阅读效率提升</text>
+    </g>
+    
+  </g>
+  
+  
+  <g transform="translate(60, 560)">
+    <rect x="0" y="0" width="1160" height="100" fill="#FAFAFA" stroke="#C2002F" stroke-width="2" stroke-dasharray="4,0" />
+    <text x="30" y="40" font-family="SimHei, sans-serif" font-size="18" font-weight="bold" fill="#C2002F">核心结论 (Key Takeaway)</text>
+    <text x="30" y="75" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#333333">
+      图表不是装饰品，而是数据的高维投影。我们将构建一套<tspan font-weight="bold" fill="#C2002F">"设计-写作-自查"</tspan>的标准化工程体系，确保图表能够像代码一样稳健运行。
+    </text>
+  </g>
+  
+  <text x="60" y="690" font-family="Arial" font-size="12" fill="#999999">Source: Freeman, W. (2020). How to write a good CVPR submission.</text>
+</svg>
