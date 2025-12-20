@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <!-- Background -->
+  <rect width="1280" height="720" fill="#FFFFFF" />
+  
+  <!-- Header Bar -->
+  <rect x="0" y="0" width="1280" height="20" fill="#C2002F" />
+  <text x="1240" y="55" text-anchor="end" font-family="Arial" font-size="14" fill="#999">6 / 13</text>
+  
+  <!-- Title -->
+  <text x="60" y="80" font-family="SimSun, serif" font-size="36" font-weight="bold" fill="#C2002F">
+    Figure 2 机制拆解：Attention 是如何工作的？ (Mechanism)
+  </text>
+  <line x1="60" y1="100" x2="1220" y2="100" stroke="#E0E0E0" stroke-width="2" />
+  
+  <!-- Content Container -->
+  <g transform="translate(60, 140)">
+    
+    <!-- Diagram 1: Scaled Dot-Product Attention (The "Atom") -->
+    <g transform="translate(0, 0)">
+      <text x="100" y="20" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#333" text-anchor="middle">Scaled Dot-Product</text>
+      
+      <!-- Flow Diagram -->
+      <g transform="translate(20, 40)">
+        <!-- Inputs -->
+        <text x="30" y="280" font-family="Arial" font-size="14" fill="#666">MatMul</text>
+        <rect x="10" y="260" width="140" height="30" rx="4" fill="#FAFAFA" stroke="#333" stroke-width="1.5"/>
+        
+        <text x="30" y="230" font-family="Arial" font-size="14" fill="#666">Scale</text>
+        <rect x="10" y="210" width="140" height="30" rx="4" fill="#FAFAFA" stroke="#333" stroke-width="1.5"/>
+
+        <text x="30" y="180" font-family="Arial" font-size="14" fill="#666">Mask (Opt.)</text>
+        <rect x="10" y="160" width="140" height="30" rx="4" fill="#FCE4EC" stroke="#C2002F" stroke-width="1.5" stroke-dasharray="4,2"/>
+
+        <text x="30" y="130" font-family="Arial" font-size="14" fill="#666">SoftMax</text>
+        <rect x="10" y="110" width="140" height="30" rx="4" fill="#C2002F" fill-opacity="0.1" stroke="#C2002F" stroke-width="1.5"/>
+
+        <text x="30" y="80" font-family="Arial" font-size="14" fill="#666">MatMul</text>
+        <rect x="10" y="60" width="140" height="30" rx="4" fill="#FAFAFA" stroke="#333" stroke-width="1.5"/>
+        
+        <!-- Arrows connecting boxes -->
+        <line x1="80" y1="260" x2="80" y2="240" stroke="#333" stroke-width="1.5" marker-end="url(#arrow)"/>
+        <line x1="80" y1="210" x2="80" y2="190" stroke="#333" stroke-width="1.5" marker-end="url(#arrow)"/>
+        <line x1="80" y1="160" x2="80" y2="140" stroke="#333" stroke-width="1.5" marker-end="url(#arrow)"/>
+        <line x1="80" y1="110" x2="80" y2="90" stroke="#333" stroke-width="1.5" marker-end="url(#arrow)"/>
+        
+        <!-- Inputs Label Q, K, V -->
+        <text x="20" y="320" font-family="Arial" font-size="14" font-weight="bold">Q</text>
+        <text x="80" y="320" font-family="Arial" font-size="14" font-weight="bold">K</text>
+        <text x="140" y="320" font-family="Arial" font-size="14" font-weight="bold">V</text>
+        
+        <!-- Lines from Q, K to bottom MatMul and V to top MatMul -->
+         <!-- Simplified representation -->
+      </g>
+    </g>
+
+    <!-- Diagram 2: Multi-Head Attention (The "Molecule") -->
+    <g transform="translate(250, 0)">
+       <text x="120" y="20" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#333" text-anchor="middle">Multi-Head Attention</text>
+       
+       <g transform="translate(20, 60)">
+          <!-- V, K, Q -->
+          <text x="20" y="250" font-family="Arial" font-size="14" font-weight="bold">V</text>
+          <text x="100" y="250" font-family="Arial" font-size="14" font-weight="bold">K</text>
+          <text x="180" y="250" font-family="Arial" font-size="14" font-weight="bold">Q</text>
+
+          <!-- Linear Layers (Small) -->
+          <rect x="10" y="200" width="40" height="20" fill="#E0E0E0" stroke="#999"/>
+          <rect x="90" y="200" width="40" height="20" fill="#E0E0E0" stroke="#999"/>
+          <rect x="170" y="200" width="40" height="20" fill="#E0E0E0" stroke="#999"/>
+
+          <!-- Scaled Dot-Product (Big Box) -->
+          <rect x="10" y="140" width="200" height="40" rx="4" fill="#FAFAFA" stroke="#333" stroke-width="1.5"/>
+          <text x="110" y="165" font-family="Arial" font-size="14" text-anchor="middle" fill="#333">Scaled Dot-Product</text>
+
+          <!-- Concat -->
+          <rect x="10" y="80" width="200" height="30" rx="4" fill="#FAFAFA" stroke="#333" stroke-width="1.5"/>
+          <text x="110" y="100" font-family="Arial" font-size="14" text-anchor="middle" fill="#333">Concat</text>
+
+          <!-- Linear -->
+          <rect x="10" y="30" width="200" height="30" rx="4" fill="#C2002F" fill-opacity="0.2" stroke="#C2002F" stroke-width="1.5"/>
+          <text x="110" y="50" font-family="Arial" font-size="14" text-anchor="middle" fill="#333">Linear</text>
+       </g>
+    </g>
+
+    <!-- Analysis Text Column -->
+    <g transform="translate(560, 0)">
+      
+      <!-- Point 1 -->
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="600" height="110" fill="#FAFAFA" stroke="#E0E0E0" />
+        <rect x="0" y="0" width="6" height="110" fill="#333" />
+        <text x="20" y="35" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#333">1. 输入输出接口 (I/O Interface)</text>
+        <text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="20" y="70">清晰定义张量维度。Q, K, V 输入维度均为 <tspan font-family="Courier New" font-weight="bold">d_model</tspan>，</text><text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="20" y="92">经过 Linear 投影到 <tspan font-family="Courier New" font-weight="bold">d_k, d_v</tspan> 空间，确保读者理解这种变换。</text></g>
+      
+      <!-- Point 2 -->
+      <g transform="translate(0, 130)">
+        <rect x="0" y="0" width="600" height="110" fill="#FAFAFA" stroke="#E0E0E0" />
+        <rect x="0" y="0" width="6" height="110" fill="#C2002F" />
+        <text x="20" y="35" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#C2002F">2. 内部逻辑可视 (Internal Logic)</text>
+        <text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="20" y="70">不只展示"黑盒"。Figure 2 左图把 Attention 的核心：</text><text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="20" y="92">Softmax(QK^T / sqrt(d_k))V 的每一步数学运算都具象化了。</text></g>
+      
+      <!-- Point 3 -->
+      <g transform="translate(0, 260)">
+        <rect x="0" y="0" width="600" height="110" fill="#FAFAFA" stroke="#E0E0E0" />
+        <rect x="0" y="0" width="6" height="110" fill="#333" />
+        <text x="20" y="35" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#333">3. 并行与分支 (Parallelism)</text>
+        <text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="20" y="70">右图的 h 次 stack 结构直观展示了"多头 (Multi-Head)"</text><text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="20" y="92">的并行特性，是论文强调计算效率的有力视觉证据。</text></g>
+    </g>
+  </g>
+  
+  <!-- Footer -->
+  <g transform="translate(60, 560)">
+    <rect x="0" y="0" width="1160" height="100" fill="#FAFAFA" stroke="#C2002F" stroke-width="2" />
+    <text x="30" y="40" font-family="SimHei, sans-serif" font-size="18" font-weight="bold" fill="#C2002F">核心结论 (Key Takeaway)</text>
+    <text x="30" y="75" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#333333">
+      对于复杂机制，<tspan font-weight="bold" fill="#C2002F">微观结构图 (Micro-structure)</tspan> 必须不仅展示"组件"，更要展示"计算路径"。让读者能顺着箭头在脑中"运行"一遍算法。
+    </text>
+  </g>
+  
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="0" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333" />
+    </marker>
+  </defs>
+</svg>

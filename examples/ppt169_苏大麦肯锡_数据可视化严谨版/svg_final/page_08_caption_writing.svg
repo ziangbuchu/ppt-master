@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <!-- Background -->
+  <rect width="1280" height="720" fill="#FFFFFF" />
+  
+  <!-- Header Bar -->
+  <rect x="0" y="0" width="1280" height="20" fill="#C2002F" />
+  <text x="1240" y="55" text-anchor="end" font-family="Arial" font-size="14" fill="#999">8 / 13</text>
+  
+  <!-- Title -->
+  <text x="60" y="80" font-family="SimSun, serif" font-size="36" font-weight="bold" fill="#C2002F">
+    图注 (Caption) 写作：构建三段式逻辑链
+  </text>
+  <line x1="60" y1="100" x2="1220" y2="100" stroke="#E0E0E0" stroke-width="2" />
+  
+  <!-- Content Area -->
+  <g transform="translate(60, 140)">
+    
+    <!-- Left: Example Figure and Caption -->
+    <g transform="translate(0, 0)">
+       <!-- Placeholder Figure -->
+       <rect x="0" y="0" width="500" height="250" fill="#FAFAFA" stroke="#E0E0E0" />
+       <!-- A simple line chart schematic -->
+       <line x1="50" y1="200" x2="450" y2="200" stroke="#333" stroke-width="2" /> <!-- X Axis -->
+       <line x1="50" y1="200" x2="50" y2="50" stroke="#333" stroke-width="2" /> <!-- Y Axis -->
+       <path d="M50,200 Q150,180 250,100 T450,60" fill="none" stroke="#C2002F" stroke-width="3" />
+       <text x="220" y="140" font-family="Arial" font-size="14" fill="#C2002F" font-weight="bold">Proposed Model</text>
+       
+       <!-- Caption Box (The Analysis Target) -->
+       <rect x="0" y="270" width="500" height="150" fill="#FFF" stroke="#E0E0E0" />
+       
+       <!-- The Caption Text with Color Coding -->
+       <text x="20" y="300" font-family="Times New Roman, serif" font-size="18" fill="#333">
+         <tspan font-weight="bold">Figure 3: </tspan>
+         <tspan fill="#666">As the training steps increase (x-axis), </tspan>
+         <tspan fill="#C2002F" font-weight="bold">the validation loss of our model drops rapidly below 0.2 at step 5k, </tspan>
+         <tspan fill="#000" font-weight="bold">significantly outperforming the baseline methods.</tspan>
+       </text>
+       
+       <!-- Connecting Lines -->
+       <line x1="520" y1="300" x2="560" y2="80" stroke="#999" stroke-width="1" stroke-dasharray="4,2" />
+       <line x1="520" y1="330" x2="560" y2="230" stroke="#999" stroke-width="1" stroke-dasharray="4,2" />
+       <line x1="520" y1="360" x2="560" y2="380" stroke="#999" stroke-width="1" stroke-dasharray="4,2" />
+    </g>
+
+    <!-- Right: Three Components Analysis -->
+    <g transform="translate(580, 0)">
+      
+      <!-- Component 1: Setup -->
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="580" height="100" fill="#F5F5F5" rx="5" />
+        <rect x="0" y="0" width="10" height="100" fill="#666" rx="5" /> <!-- Color Bar -->
+        <text x="30" y="35" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#333">1. 场景设定 (Setup)</text>
+        <text x="30" y="70" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666">
+          <tspan font-weight="bold">What:</tspan> 描述图表坐标轴含义或实验设置。不要假设读者记得正文内容。
+        </text>
+      </g>
+      
+      <!-- Component 2: Observation -->
+      <g transform="translate(0, 140)">
+        <rect x="0" y="0" width="580" height="100" fill="#FFF3E0" rx="5" />
+        <rect x="0" y="0" width="10" height="100" fill="#C2002F" rx="5" /> <!-- Color Bar -->
+        <text x="30" y="35" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#C2002F">2. 视觉证据 (Observation)</text>
+        <text x="30" y="70" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#333">
+          <tspan font-weight="bold">See:</tspan> 指导读者"看哪里"。描述曲线趋势、极值、交叉点等客观特征。
+        </text>
+      </g>
+      
+      <!-- Component 3: Implication -->
+      <g transform="translate(0, 280)">
+        <rect x="0" y="0" width="580" height="100" fill="#E8F5E9" rx="5" />
+        <rect x="0" y="0" width="10" height="100" fill="#333" rx="5" /> <!-- Color Bar -->
+        <text x="30" y="35" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#333">3. 结论推导 (Implication)</text>
+        <text x="30" y="70" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#333">
+          <tspan font-weight="bold">So What:</tspan> 这一现象说明了什么结论 (Effective, Fast, Robust)?
+        </text>
+      </g>
+      
+    </g>
+  </g>
+  
+  <!-- Footer -->
+  <g transform="translate(60, 560)">
+    <rect x="0" y="0" width="1160" height="100" fill="#FAFAFA" stroke="#C2002F" stroke-width="2" />
+    <text x="30" y="40" font-family="SimHei, sans-serif" font-size="18" font-weight="bold" fill="#C2002F">自我检测原则 (Self-contained Rule)</text>
+    <text x="30" y="75" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#333333">
+      优秀的图表 + Caption 是独立的阅读单元。假设读者通过"跳读"只看图表，他们能否仅凭 Caption 理解你的核心贡献？如果不能，Caption 就是失败的。
+    </text>
+  </g>
+
+</svg>

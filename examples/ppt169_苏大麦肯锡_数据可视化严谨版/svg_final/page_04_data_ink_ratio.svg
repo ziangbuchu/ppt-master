@@ -4,63 +4,46 @@
   
   
   <rect x="0" y="0" width="1280" height="20" fill="#C2002F" />
-  <text x="1240" y="55" text-anchor="end" font-family="Arial" font-size="14" fill="#999">4 / 9</text>
+  <text x="1240" y="55" text-anchor="end" font-family="Arial" font-size="14" fill="#999">4 / 13</text>
   
   
   <text x="60" y="80" font-family="SimSun, serif" font-size="36" font-weight="bold" fill="#C2002F">
-    优化 Data-Ink Ratio 本质是最大化视觉通道的信噪比 (SNR)
+    案例分析：Attention Is All You Need (NeurIPS 2017)
   </text>
   <line x1="60" y1="100" x2="1220" y2="100" stroke="#E0E0E0" stroke-width="2" />
   
   
   <g transform="translate(60, 140)">
-    
-    
-    <g transform="translate(0, 0)">
-      <text x="0" y="-10" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#333">低信噪比 (Low SNR)</text>
-      <rect x="0" y="0" width="560" height="340" fill="#EEEEEE" stroke="#999999" />
-      
-      
-      <line x1="0" y1="50" x2="560" y2="50" stroke="#FFFFFF" stroke-width="3" />
-      <line x1="0" y1="100" x2="560" y2="100" stroke="#FFFFFF" stroke-width="3" />
-      <line x1="0" y1="150" x2="560" y2="150" stroke="#FFFFFF" stroke-width="3" />
-      <line x1="0" y1="200" x2="560" y2="200" stroke="#FFFFFF" stroke-width="3" />
-      <line x1="0" y1="250" x2="560" y2="250" stroke="#FFFFFF" stroke-width="3" />
-      
-      
-      <rect x="50" y="100" width="60" height="240" fill="#BBBBBB" />
-      <rect x="60" y="90" width="60" height="240" fill="#999999" />
-      <rect x="150" y="150" width="60" height="190" fill="#BBBBBB" />
-      <rect x="160" y="140" width="60" height="190" fill="#999999" />
-      <rect x="250" y="80" width="60" height="260" fill="#BBBBBB" />
-      <rect x="260" y="70" width="60" height="260" fill="#999999" />
-      
-      
-      <text x="350" y="60" font-family="SimHei, sans-serif" font-size="16" fill="#666666">❌ 视觉噪音 (Noise)</text>
-      <text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="350" y="90">• 冗余网格线</text><text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="350" y="115">• 无意义3D效果</text><text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="350" y="140">• 干扰性背景色</text></g>
-    
-    
-    <g transform="translate(600, 0)">
-      <text x="0" y="-10" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#C2002F">高信噪比 (High SNR)</text>
-      <rect x="0" y="0" width="560" height="340" fill="#FFFFFF" stroke="#333333" />
-      
-      <line x1="50" y1="300" x2="510" y2="300" stroke="#333333" stroke-width="1" />
-      <line x1="50" y1="20" x2="50" y2="300" stroke="#333333" stroke-width="1" />
-      
-      
-      <circle cx="100" cy="120" r="5" fill="#333" />
-      <line x1="100" y1="100" x2="100" y2="140" stroke="#333" stroke-width="2" />
-      <circle cx="200" cy="180" r="5" fill="#333" />
-      <line x1="200" y1="160" x2="200" y2="200" stroke="#333" stroke-width="2" />
-      <circle cx="300" cy="90" r="5" fill="#333" />
-      <line x1="300" y1="70" x2="300" y2="110" stroke="#333" stroke-width="2" />
-      
-      
-      <polyline points="100,120 200,180 300,90 400,150" fill="none" stroke="#C2002F" stroke-width="4" />
-      
-      
-      <text x="350" y="60" font-family="SimHei, sans-serif" font-size="16" fill="#C2002F">✅ 有效信号 (Signal)</text>
-      <text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="350" y="90">• 数据点与趋势线</text><text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="350" y="115">• 置信区间 (Confidence)</text><text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="350" y="140">• 极简坐标轴</text></g>
+     <rect x="0" y="0" width="1160" height="400" fill="#FAFAFA" stroke="#E0E0E0" />
+     
+     <g transform="translate(50, 50)">
+        <text x="0" y="40" font-family="Times New Roman, serif" font-size="48" font-weight="bold" fill="#333">Attention Is All You Need</text>
+        <text x="0" y="90" font-family="Times New Roman, serif" font-size="24" fill="#666">Vaswani et al., Google Brain</text>
+        
+        <rect x="0" y="140" width="1060" height="2" fill="#C2002F" />
+        
+        <g transform="translate(0, 180)">
+           <text x="0" y="30" font-family="SimHei, sans-serif" font-size="24" font-weight="bold" fill="#333">为什么选择这篇论文作为范例？</text>
+           
+           <g transform="translate(0, 60)">
+              <circle cx="15" cy="15" r="15" fill="#C2002F" />
+              <text x="15" y="22" text-anchor="middle" font-family="Arial" font-size="18" fill="white" font-weight="bold">1</text>
+              <text x="45" y="24" font-family="Microsoft YaHei, sans-serif" font-size="20" fill="#333">影响深远：引用 130,000+ 次，改变了 AI 范式的这种影响力通常伴随着极其清晰的表达。</text>
+           </g>
+           
+           <g transform="translate(0, 120)">
+               <circle cx="15" cy="15" r="15" fill="#C2002F" />
+               <text x="15" y="22" text-anchor="middle" font-family="Arial" font-size="18" fill="white" font-weight="bold">2</text>
+               <text x="45" y="24" font-family="Microsoft YaHei, sans-serif" font-size="20" fill="#333">极简美学：全篇仅 4 张图、3 个表，没有冗余的装饰，只有逻辑的骨架。</text>
+           </g>
+           
+           <g transform="translate(0, 180)">
+               <circle cx="15" cy="15" r="15" fill="#C2002F" />
+               <text x="15" y="22" text-anchor="middle" font-family="Arial" font-size="18" fill="white" font-weight="bold">3</text>
+               <text x="45" y="24" font-family="Microsoft YaHei, sans-serif" font-size="20" fill="#333">规范典范：其图表设计（Table/Figure）已成为近 5 年来 NLP 领域的实际标准。</text>
+           </g>
+        </g>
+     </g>
   </g>
   
   
@@ -68,10 +51,9 @@
     <rect x="0" y="0" width="1160" height="100" fill="#FAFAFA" stroke="#C2002F" stroke-width="2" />
     <text x="30" y="40" font-family="SimHei, sans-serif" font-size="18" font-weight="bold" fill="#C2002F">核心结论 (Key Takeaway)</text>
     <text x="30" y="75" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#333333">
-      Edward Tufte 的 "Data-Ink Ratio" 原则在计算机科学中的映射即为 <tspan font-weight="bold" fill="#C2002F">"最大化信噪比"</tspan>。任何不表达数据变化的像素都是对读者认知带宽 (Cognitive Bandwidth) 的浪费。
+      顶级论文的共同特征：<tspan font-weight="bold" fill="#C2002F">图表不是文字的附庸，而是独立的叙事单元。</tspan> 我们将逐一剖析其中的 Figure 1, Figure 2 和 Table 1。
     </text>
   </g>
   
-  
-  <text x="60" y="690" font-family="Arial" font-size="12" fill="#999999">Source: Tufte, E. (1983). The Visual Display of Quantitative Information.</text>
+  <text x="60" y="690" font-family="Arial" font-size="12" fill="#999999"></text>
 </svg>

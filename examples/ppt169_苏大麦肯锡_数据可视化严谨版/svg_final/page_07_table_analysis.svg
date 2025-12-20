@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <!-- Background -->
+  <rect width="1280" height="720" fill="#FFFFFF" />
+  
+  <!-- Header Bar -->
+  <rect x="0" y="0" width="1280" height="20" fill="#C2002F" />
+  <text x="1240" y="55" text-anchor="end" font-family="Arial" font-size="14" fill="#999">7 / 13</text>
+  
+  <!-- Title -->
+  <text x="60" y="80" font-family="SimSun, serif" font-size="36" font-weight="bold" fill="#C2002F">
+    Table 1 细节深度：表不只是数据，更是论证 (Argumentation)
+  </text>
+  <line x1="60" y1="100" x2="1220" y2="100" stroke="#E0E0E0" stroke-width="2" />
+  
+  <!-- Left Side: The Table Recreation -->
+  <g transform="translate(60, 140)">
+     <text x="0" y="20" font-family="Arial" font-size="14" fill="#333" font-weight="bold">Table 1: Maximum path lengths, per-layer complexity and minimum number of sequential operations for different layer types.</text>
+     
+     <!-- Placeholder for Table 1 -->
+     <rect x="0" y="40" width="600" height="200" fill="#F0F0F0" stroke="#CCCCCC" stroke-width="2" stroke-dasharray="5,5" />
+     <text x="300" y="140" text-anchor="middle" font-family="Arial" font-size="16" fill="#666">
+          [Insert Table 1 (Maximum path lengths...)]
+     </text>
+     <text x="300" y="170" text-anchor="middle" font-family="Arial" font-size="14" fill="#999">
+          (Vector table removed for manual insertion)
+     </text>
+  </g>
+
+  <!-- Right Side: Analysis Points -->
+  <g transform="translate(700, 140)">
+      
+      <!-- Point 1 -->
+      <g transform="translate(0, 0)">
+        <text x="0" y="20" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#333">1. 视觉层级 (Visual Hierarchy)</text>
+        <text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="0" y="55">为何 <tspan font-weight="bold">Self-Attention</tspan> 置顶？为何 <tspan font-weight="bold">O(1)</tspan> 加粗？</text><text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="0" y="77">表格不是随机排列的，它是为了<tspan font-weight="bold" fill="#C2002F">凸显核心优势</tspan>。</text><text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="0" y="99">读者第一眼看到的必须是你的"胜利"。</text></g>
+      
+      <!-- Point 2 -->
+      <g transform="translate(0, 130)">
+        <text x="0" y="20" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#333">2. 变量完备性 (Variable Scope)</text>
+        <text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="0" y="55">看 Caption。必须定义所有出现的符号 (n, d, k)。</text><text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="0" y="77">符合 "Self-contained" 原则：仅仅看表和Caption，</text><text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="0" y="99">不翻正文也能理解表格在说什么。</text></g>
+      
+      <!-- Point 3 -->
+      <g transform="translate(0, 260)">
+        <text x="0" y="20" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#333">3. 三线表规范 (Three-line Table)</text>
+        <text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="0" y="55">IEEE/ACM 标准格式：顶线、底线粗，</text><text font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666" x="0" y="77">栏目线细，<tspan font-weight="bold">绝无竖线</tspan>。这是学术专业性的基本底线。</text></g>
+  </g>
+  
+  <!-- Footer -->
+  <g transform="translate(60, 560)">
+    <rect x="0" y="0" width="1160" height="100" fill="#FAFAFA" stroke="#C2002F" stroke-width="2" />
+    <text x="30" y="40" font-family="SimHei, sans-serif" font-size="18" font-weight="bold" fill="#C2002F">核心结论 (Key Takeaway)</text>
+    <text x="30" y="75" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#333333">
+      表格是两种算法的<tspan font-weight="bold" fill="#C2002F">角斗场</tspan>。通过行排序、加粗和对标项的选择 (如 Max Path Length)，你可以隐性地引导读者的判断，让数据自己"喊"出你的结论。
+    </text>
+  </g>
+
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <!-- Background -->
+  <rect width="1280" height="720" fill="#FFFFFF" />
+  
+  <!-- Header Bar -->
+  <rect x="0" y="0" width="1280" height="20" fill="#C2002F" />
+  <text x="1240" y="55" text-anchor="end" font-family="Arial" font-size="14" fill="#999">13 / 13</text>
+  
+  <!-- Title -->
+  <text x="640" y="100" font-family="SimSun, serif" font-size="42" font-weight="bold" fill="#C2002F" text-anchor="middle">
+    总结
+  </text>
+  
+  <!-- Central Message -->
+  <g transform="translate(0, 150)">
+    <rect x="200" y="0" width="880" height="120" fill="#FAFAFA" stroke="#C2002F" stroke-width="3" rx="10" />
+    <text x="640" y="55" font-family="Arial" font-size="36" font-weight="bold" fill="#333" text-anchor="middle">
+      Visualization is Argumentation.
+    </text>
+    <text x="640" y="95" font-family="SimHei, sans-serif" font-size="28" fill="#666" text-anchor="middle">
+      可视化即论证。
+    </text>
+  </g>
+  
+  <!-- Three Pillars -->
+  <g transform="translate(100, 320)">
+     
+     <!-- Pillar 1 -->
+     <g transform="translate(0, 0)">
+       <rect x="0" y="0" width="340" height="150" fill="#F5F5F5" stroke="#C2002F" stroke-width="2" rx="5" />
+       <text x="170" y="45" text-anchor="middle" font-family="SimHei, sans-serif" font-size="24" font-weight="bold" fill="#C2002F">Logic First</text>
+       <text x="170" y="80" text-anchor="middle" font-family="SimHei, sans-serif" font-size="18" fill="#333">逻辑优先</text>
+       <line x1="50" y1="100" x2="290" y2="100" stroke="#E0E0E0" />
+       <text x="170" y="130" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666">先理清逻辑链，再动笔画图</text>
+     </g>
+
+     <!-- Pillar 2 -->
+     <g transform="translate(380, 0)">
+       <rect x="0" y="0" width="340" height="150" fill="#F5F5F5" stroke="#333" stroke-width="2" rx="5" />
+       <text x="170" y="45" text-anchor="middle" font-family="SimHei, sans-serif" font-size="24" font-weight="bold" fill="#333">Rigor over Beauty</text>
+       <text x="170" y="80" text-anchor="middle" font-family="SimHei, sans-serif" font-size="18" fill="#333">严谨大于美观</text>
+       <line x1="50" y1="100" x2="290" y2="100" stroke="#E0E0E0" />
+       <text x="170" y="130" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666">专业性永远高于装饰性</text>
+     </g>
+
+     <!-- Pillar 3 -->
+     <g transform="translate(760, 0)">
+       <rect x="0" y="0" width="340" height="150" fill="#F5F5F5" stroke="#666" stroke-width="2" rx="5" />
+       <text x="170" y="45" text-anchor="middle" font-family="SimHei, sans-serif" font-size="24" font-weight="bold" fill="#666">Empathy</text>
+       <text x="170" y="80" text-anchor="middle" font-family="SimHei, sans-serif" font-size="18" fill="#333">读者视角</text>
+       <line x1="50" y1="100" x2="290" y2="100" stroke="#E0E0E0" />
+       <text x="170" y="130" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666">站在审稿人的角度设计</text>
+     </g>
+
+  </g>
+  
+  <!-- Key Takeaway from Transformer Paper -->
+  <g transform="translate(100, 510)">
+    <rect x="0" y="0" width="1080" height="80" fill="#FAFAFA" stroke="#E0E0E0" rx="5" />
+    <text x="30" y="30" font-family="SimHei, sans-serif" font-size="16" font-weight="bold" fill="#C2002F">今日案例回顾 (Attention Is All You Need)</text>
+    <text x="30" y="60" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#333">
+      4张图 + 3个表 = 130,000+ 引用。极简、清晰、自洽 —— 这就是顶级论文的可视化标准。
+    </text>
+  </g>
+  
+  <!-- Footer -->
+  <g transform="translate(60, 620)">
+    <text x="580" y="30" font-family="Arial" font-size="20" fill="#999" text-anchor="middle">
+      Thank You &amp; Q&amp;A
+    </text>
+  </g>
+
+</svg>

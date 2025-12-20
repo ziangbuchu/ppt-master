@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <!-- Background -->
+  <rect width="1280" height="720" fill="#FFFFFF" />
+  
+  <!-- Header Bar -->
+  <rect x="0" y="0" width="1280" height="20" fill="#C2002F" />
+  <text x="1240" y="55" text-anchor="end" font-family="Arial" font-size="14" fill="#999">11 / 13</text>
+  
+  <!-- Title -->
+  <text x="60" y="80" font-family="SimSun, serif" font-size="36" font-weight="bold" fill="#C2002F">
+    投稿前自查清单 (Pre-flight Checklist)
+  </text>
+  <line x1="60" y1="100" x2="1220" y2="100" stroke="#E0E0E0" stroke-width="2" />
+  
+  <!-- Content Area: Simple List Layout -->
+  <g transform="translate(60, 130)">
+    
+    <!-- Left Column -->
+    <g transform="translate(0, 0)">
+      
+      <!-- Item 1: Format -->
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="550" height="100" fill="#FAFAFA" stroke="#E0E0E0" rx="5" />
+        <rect x="0" y="0" width="8" height="100" fill="#C2002F" rx="5" />
+        <text x="30" y="35" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#333">1. 格式 (Format)</text>
+        <text x="30" y="60" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666">☐ 是否使用矢量图 (PDF/EPS/SVG)？</text>
+        <text x="30" y="85" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666">☐ 位图分辨率是否 ≥ 300 DPI？</text>
+      </g>
+      
+      <!-- Item 2: Legibility -->
+      <g transform="translate(0, 120)">
+        <rect x="0" y="0" width="550" height="100" fill="#FAFAFA" stroke="#E0E0E0" rx="5" />
+        <rect x="0" y="0" width="8" height="100" fill="#333" rx="5" />
+        <text x="30" y="35" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#333">2. 易读性 (Legibility)</text>
+        <text x="30" y="60" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666">☐ 黑白打印后是否仍可区分数据？</text>
+        <text x="30" y="85" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666">☐ 图中最小字体 ≥ 8pt？</text>
+      </g>
+      
+      <!-- Item 3: Completeness -->
+      <g transform="translate(0, 240)">
+        <rect x="0" y="0" width="550" height="100" fill="#FAFAFA" stroke="#E0E0E0" rx="5" />
+        <rect x="0" y="0" width="8" height="100" fill="#666" rx="5" />
+        <text x="30" y="35" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#333">3. 完备性 (Completeness)</text>
+        <text x="30" y="60" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666">☐ 所有坐标轴是否有标签和单位？</text>
+        <text x="30" y="85" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666">☐ Caption 是否解释了所有缩写和符号？</text>
+      </g>
+      
+    </g>
+    
+    <!-- Right Column -->
+    <g transform="translate(590, 0)">
+      
+      <!-- Item 4: Layout -->
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="550" height="100" fill="#FAFAFA" stroke="#E0E0E0" rx="5" />
+        <rect x="0" y="0" width="8" height="100" fill="#999" rx="5" />
+        <text x="30" y="35" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#333">4. 布局 (Layout)</text>
+        <text x="30" y="60" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666">☐ 子图是否对齐、间距一致？</text>
+        <text x="30" y="85" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666">☐ 是否去除了多余边框和背景色？</text>
+      </g>
+      
+      <!-- Item 5: Typography -->
+      <g transform="translate(0, 120)">
+        <rect x="0" y="0" width="550" height="100" fill="#FAFAFA" stroke="#E0E0E0" rx="5" />
+        <rect x="0" y="0" width="8" height="100" fill="#C2002F" rx="5" />
+        <text x="30" y="35" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#333">5. 字体 (Typography)</text>
+        <text x="30" y="60" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666">☐ 全图是否使用统一字体 (Arial/Helvetica)？</text>
+        <text x="30" y="85" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666">☐ 中英文混排格式是否规范？</text>
+      </g>
+      
+      <!-- Item 6: Self-contained -->
+      <g transform="translate(0, 240)">
+        <rect x="0" y="0" width="550" height="100" fill="#FAFAFA" stroke="#E0E0E0" rx="5" />
+        <rect x="0" y="0" width="8" height="100" fill="#333" rx="5" />
+        <text x="30" y="35" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#333">6. 独立性 (Self-contained)</text>
+        <text x="30" y="60" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666">☐ 仅看图+Caption能否理解核心结论？</text>
+        <text x="30" y="85" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#666">☐ 是否包含足够的上下文信息？</text>
+      </g>
+      
+    </g>
+
+  </g>
+  
+  <!-- Pro Tip Box -->
+  <g transform="translate(60, 510)">
+    <rect x="0" y="0" width="1160" height="100" fill="#FFF3E0" stroke="#C2002F" stroke-width="2" rx="5" />
+    <text x="30" y="35" font-family="SimHei, sans-serif" font-size="18" font-weight="bold" fill="#C2002F">💡 专家提示</text>
+    <text x="30" y="65" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#333">
+      不要只在屏幕上看图。把论文打印出来，站起来从一米外看。如果看不清重点，那就是设计失败。
+    </text>
+    <text x="30" y="90" font-family="Arial" font-size="12" fill="#999">
+      Checklist adapted from CVPR/ICLR/NeurIPS Author Guidelines.
+    </text>
+  </g>
+
+</svg>

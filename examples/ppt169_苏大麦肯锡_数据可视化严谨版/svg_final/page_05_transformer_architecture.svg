@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <!-- Background -->
+  <rect width="1280" height="720" fill="#FFFFFF" />
+  
+  <!-- Header Bar -->
+  <rect x="0" y="0" width="1280" height="20" fill="#C2002F" />
+  <text x="1240" y="55" text-anchor="end" font-family="Arial" font-size="14" fill="#999">5 / 13</text>
+  
+  <!-- Title -->
+  <text x="60" y="80" font-family="SimSun, serif" font-size="36" font-weight="bold" fill="#C2002F">
+    Figure 1 深度拆解：架构图的设计决策 (Design Decisions)
+  </text>
+  <line x1="60" y1="100" x2="1220" y2="100" stroke="#E0E0E0" stroke-width="2" />
+  
+  <!-- Main Content Area -->
+  <g transform="translate(60, 140)">
+    
+    <!-- Left Column: The Figure -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="450" height="400" fill="#FFFFFF" stroke="#E0E0E0" />
+      
+      <!-- Placeholder for Transformer Architecture -->
+      <rect x="10" y="55" width="430" height="300" fill="#F0F0F0" stroke="#CCCCCC" stroke-width="2" stroke-dasharray="5,5" />
+      <text x="225" y="200" text-anchor="middle" font-family="Arial" font-size="16" fill="#666">
+          [Insert Transformer Architecture (Figure 1)]
+      </text>
+      <text x="225" y="230" text-anchor="middle" font-family="Arial" font-size="14" fill="#999">
+          (Vector image removed for compatibility)
+      </text>
+      
+      <!-- Caption -->
+      <text x="225" y="390" text-anchor="middle" font-size="12" fill="#999">Figure 1: The Transformer (Source: Vaswani et al. 2017)</text>
+    </g>
+    
+    <!-- Right Column: Analysis Points -->
+    <g transform="translate(480, 0)">
+      
+      <!-- Point 1 -->
+      <g transform="translate(0, 0)">
+        <path fill="#C2002F" d="M0,0 h10 l10,15 l-10,15 h-10 Z" />
+        <text x="25" y="20" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#333">1. 布局决策 (Layout)</text>
+        <text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="25" y="55">为什么是垂直布局？这符合深度学习中</text><text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="25" y="77">"Bottom-up" 的数据流直觉。左右对称的</text><text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="25" y="99">Encoder-Decoder 结构，一眼识别 Seg2Seq 范式。</text></g>
+      
+      <!-- Point 2 -->
+      <g transform="translate(0, 140)">
+        <path fill="#C2002F" d="M0,0 h10 l10,15 l-10,15 h-10 Z" />
+        <text x="25" y="20" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#333">2. 模块化 (Modularity)</text>
+        <text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="25" y="55">为了复现而画。显式画出 Residual Connection</text><text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="25" y="77">(Add &amp; Norm) 的旁路箭头，直观展示了</text><text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="25" y="99">"Gradient Highway" 如何缓解梯度消失。</text></g>
+      
+      <!-- Point 3 -->
+      <g transform="translate(0, 280)">
+        <path fill="#C2002F" d="M0,0 h10 l10,15 l-10,15 h-10 Z" />
+        <text x="25" y="20" font-family="SimHei, sans-serif" font-size="20" font-weight="bold" fill="#333">3. 抽象权衡 (Trade-offs)</text>
+        <text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="25" y="55">作者用 <tspan font-family="Courier New, monospace" font-weight="bold">Nx</tspan> 标注堆叠层数，而非画出6个</text><text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="25" y="77">重复模块。这体现了学术绘图的"抽象"</text><text font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#666" x="25" y="99">原则：展示通用规律，而非单一实例。</text></g>
+    </g>
+  </g>
+  
+  <!-- Footer Box -->
+  <g transform="translate(60, 560)">
+    <rect x="0" y="0" width="1160" height="100" fill="#FAFAFA" stroke="#C2002F" stroke-width="2" stroke-dasharray="0,0" />
+    <text x="30" y="40" font-family="SimHei, sans-serif" font-size="18" font-weight="bold" fill="#C2002F">核心结论 (Key Takeaway)</text>
+    <text x="30" y="75" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#333333">
+      架构图本质上是算法的<tspan font-weight="bold" fill="#C2002F">逻辑拓扑 (Logic Topology)</tspan>。优秀的架构图能同时服务于"理解原理"的审稿人和"尝试复现"的工程师。
+    </text>
+  </g>
+  
+  <text x="60" y="690" font-family="Arial" font-size="12" fill="#999999"></text>
+</svg>
